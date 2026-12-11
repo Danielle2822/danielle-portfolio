@@ -46,6 +46,57 @@ body {
   margin: 50px auto;
   float: left;
 }
+.project {
+    margin: 50px 0;
+}
+
+.project-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.project-image img {
+    width: 300px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.project-text {
+    flex: 1;
+    text-align: left;
+}
+
+.project-text h2 {
+    margin-top: 0;
+    color: #003366;
+}
+
+.project-text h3 {
+    color: #003366;
+    margin-top: 20px;
+}
+
+.project-text ul {
+    padding-left: 20px;
+}
+
+.project-text li {
+    margin-bottom: 8px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .project-container {
+        flex-direction: column;
+    }
+
+    .project-image img {
+        width: 100%;
+        max-width: 400px;
+    }
+}
 
 
 
