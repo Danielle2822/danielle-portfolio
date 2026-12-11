@@ -1,105 +1,95 @@
 body {
->  font-family: Arial, sans-serif;
->  line-height: 1.6;
->  margin: 0;
->  padding: 0;
->  background-color: #f6f8fa;
->  color: #333;
-> }
->
-> header {
->  background-color: #fff;
->  padding: 2rem;
->  text-align: center;
->  border-bottom: 1px solid #ddd;
-> }
->
-> nav a {
->  margin: 0 10px;
->  text-decoration: none;
->  color: #0077cc;
-> }
->
-> main {
->  padding: 2rem;
->  max-width: 800px;
->  margin: auto;
-> }
->
-> footer {
->  text-align: center;
->  padding: 1rem;
->  background-color: #eee;
->  margin-top: 2rem;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f6f8fa;
+    color: #333;
 }
+
+header {
+    background-color: #fff;
+    padding: 2rem;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #0077cc;
+}
+
+main {
+    padding: 2rem;
+    max-width: 1000px;
+    margin: auto;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #eee;
+    margin-top: 2rem;
+}
+
 .profile-photo {
-  width: 120px;
-  height: auto;
-  border-radius: 50%;
-  display: block;
-  margin: 20px auto;
-  float: left;
-}
-.photo {
-  width: 400px;
-  height: auto;
-  margin: 50px auto;
-  float: left;
-}
-.project {
-    margin: 50px 0;
-}
-
-.project-container {
-    display: flex;
-    align-items: flex-start;
-    gap: 30px;
-}
-
-.project-image img {
-    width: 300px;
+    width: 120px;
     height: auto;
-    border-radius: 10px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    border-radius: 50%;
+    display: block;
+    margin: 20px auto;
 }
 
-.project-text {
-    flex: 1;
-    text-align: left;
+.photo {
+    width: 400px;
+    max-width: 100%;
+    height: auto;
 }
 
-.project-text h2 {
-    margin-top: 0;
+/* Transport Booking Project */
+
+.project-card {
+    background: white;
+    padding: 30px;
+    margin-top: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.project-card h2 {
     color: #003366;
 }
 
-.project-text h3 {
-    color: #003366;
+.project-tagline {
+    font-style: italic;
+    color: #666;
+}
+
+.tech-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.tech-stack span {
+    background: #003366;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.project-button {
+    display: inline-block;
     margin-top: 20px;
+    background: #003366;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 8px;
 }
 
-.project-text ul {
-    padding-left: 20px;
+.project-button:hover {
+    background: #0055a5;
 }
-
-.project-text li {
-    margin-bottom: 8px;
-}
-
-/* Mobile Responsive */
-@media (max-width: 768px) {
-    .project-container {
-        flex-direction: column;
-    }
-
-    .project-image img {
-        width: 100%;
-        max-width: 400px;
-    }
-}
-
-
-
-
-
-
