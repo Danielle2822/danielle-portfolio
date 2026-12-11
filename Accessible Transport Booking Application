@@ -1,0 +1,170 @@
+<section class="project-card">
+  <div class="project-content">
+    <h2>Accessible Transport Booking Application</h2>
+
+    <p class="project-tagline">
+      A user-centred transport booking system designed to improve accessibility and reduce communication barriers for older adults attending day centre services.
+    </p>
+
+    <div class="project-overview">
+      <h3>Project Overview</h3>
+      <p>
+        This project was developed as part of my Open University TM470 Computing & IT Project.
+        The goal was to replace a traditional phone-based booking process with an accessible,
+        easy-to-use digital alternative that supports older adults and users with limited
+        digital confidence.
+      </p>
+
+      <p>
+        Through observation and user research, I identified common challenges including
+        booking delays, miscommunication, lack of written confirmation, and increased
+        cognitive load. The resulting solution provides a clear step-by-step booking
+        experience that allows users to book, view, and confirm transport journeys with confidence.
+      </p>
+    </div>
+
+    <div class="project-features">
+      <h3>Key Features</h3>
+      <ul>
+        <li>Secure login system</li>
+        <li>Transport booking and scheduling workflow</li>
+        <li>Booking confirmation and saved booking history</li>
+        <li>Real-time seat availability display</li>
+        <li>Responsive mobile-first design</li>
+        <li>Text-to-speech support for improved accessibility</li>
+        <li>High-contrast interface compliant with WCAG guidelines</li>
+        <li>Keyboard navigation support</li>
+      </ul>
+    </div>
+
+    <div class="project-tech">
+      <h3>Technologies Used</h3>
+      <div class="tech-stack">
+        <span>React</span>
+        <span>JavaScript</span>
+        <span>HTML5</span>
+        <span>CSS3</span>
+        <span>Docker</span>
+        <span>PostgreSQL</span>
+        <span>LocalStack</span>
+        <span>GitHub</span>
+      </div>
+    </div>
+
+    <div class="project-accessibility">
+      <h3>Accessibility Focus</h3>
+      <p>
+        Accessibility was a core requirement throughout development. The application was
+        designed around WCAG 2.2 recommendations and tested using Lighthouse, keyboard-only
+        navigation, contrast analysis tools, and usability testing with representative users.
+      </p>
+
+      <ul>
+        <li>Large touch-friendly buttons</li>
+        <li>High-contrast colour scheme</li>
+        <li>Clear visual focus indicators</li>
+        <li>Readable typography and scalable text</li>
+        <li>ARIA labels and semantic HTML structure</li>
+        <li>Optional text-to-speech functionality</li>
+      </ul>
+    </div>
+
+    <div class="project-results">
+      <h3>Results & Evaluation</h3>
+      <p>
+        Usability testing demonstrated that users were able to complete the booking process
+        successfully, with participants reporting that the system was clear, simple to follow,
+        and easier to understand than traditional phone-based booking methods.
+      </p>
+
+      <p>
+        Feedback from testing led to further refinements including larger touch targets,
+        improved navigation cues, enhanced readability, and more prominent booking information.
+      </p>
+    </div>
+
+    <div class="project-learnings">
+      <h3>What I Learned</h3>
+      <p>
+        This project strengthened my skills in React development, accessibility testing,
+        responsive design, user-centred development, database integration, Docker-based
+        environments, and iterative software development. It also provided valuable experience
+        applying research and usability findings to solve a real-world problem.
+      </p>
+    </div>
+
+    <a href="#" class="project-button">View Project Details</a>
+  </div>
+</section>
+
+<style>
+.project-card {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.project-content h2 {
+  color: #003366;
+  margin-bottom: 10px;
+  font-size: 2rem;
+}
+
+.project-tagline {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 30px;
+  font-style: italic;
+}
+
+.project-content h3 {
+  color: #003366;
+  margin-top: 30px;
+  margin-bottom: 15px;
+}
+
+.project-content p {
+  line-height: 1.7;
+  color: #333;
+}
+
+.project-content ul {
+  padding-left: 20px;
+}
+
+.project-content li {
+  margin-bottom: 8px;
+}
+
+.tech-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tech-stack span {
+  background: #003366;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+}
+
+.project-button {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 12px 24px;
+  background: #003366;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: 0.3s ease;
+}
+
+.project-button:hover {
+  background: #0055a5;
+}
+</style>
